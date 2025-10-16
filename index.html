@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Загадка от Жака Фреско</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <div class="meme-text">
+        <p id="riddle-top">Загадка от Жака Фреско</p>
+        <h1 id="riddle-main"></h1>
+        <p id="riddle-bottom"></p>
+    </div>
+    <button id="reset-button">Сбросить</button>
+</div>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Введите вашу загадку</h2>
+        <form id="riddle-form">
+            <label for="riddle-input">Текст загадки:</label>
+            <input type="text" id="riddle-input" placeholder="Так как работает модерация?" required>
+            <label for="time-input">Время на размышление:</label>
+            <input type="text" id="time-input" placeholder="30 сек" required>
+            <button type="submit">Сохранить</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
